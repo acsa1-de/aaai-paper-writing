@@ -1,0 +1,4 @@
+interface:
+  display_name: "AAAI Paper Writing"
+  short_description: "Polish AAAI papers with rigorous writing and layout"
+  default_prompt: "Use $aaai-paper-writing to revise this manuscript for concise AAAI-style writing and stable two-column layout."
